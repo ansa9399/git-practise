@@ -1,0 +1,2 @@
+hey there its second file made in practise 
+now ansa will stage essay1.txt and essay2.txt and then  commit them,for this go to source panel and there click + and then commit
